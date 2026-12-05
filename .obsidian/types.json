@@ -1,0 +1,16 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "dates": "date",
+    "date-start": "date",
+    "date-end": "date",
+    "travel-companions": "multitext",
+    "destination": "multitext",
+    "data-start": "date",
+    "date": "datetime",
+    "end-date": "date",
+    "area": "multitext"
+  }
+}

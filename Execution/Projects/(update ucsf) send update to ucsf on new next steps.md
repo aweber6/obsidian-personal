@@ -1,0 +1,36 @@
+---
+type: project
+nickname: update ucsf
+folder-name: update_ucsf-2605
+status: complete
+start-date: 2026-05-13
+end-date: 2026-06-22
+area:
+  - "[[TTC]]"
+effort:
+---
+## Context
+
+---
+## Outputs
+- Message sent on MyChart
+---
+## Environment
+
+---
+## Quick Start
+- get blood drawn
+- send additional medical records from hysteroscopy
+- get fertility appointments set up
+---
+## Support Notes
+```dataview
+TABLE
+FROM "Atlas/Support Notes - Project"
+WHERE project = this.file.link
+```
+---
+## Links
+- PWOG records email: https://app.sparkmailapp.com/web-share/b18-jAzaKCto60-71yNFNVA-OMlnOndUnrSOtj_2
+
+
