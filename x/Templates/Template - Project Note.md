@@ -20,18 +20,7 @@ area:
 effort:
 ---
 
-## Context
 
----
-## Outputs
-
----
-## Quick Start
-
----
-## Environment
-
----
 ## Support Notes
 ```dataview
 TABLE
