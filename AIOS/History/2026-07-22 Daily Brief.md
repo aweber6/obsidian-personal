@@ -28,7 +28,7 @@ Today is **Wednesday July 22, 2026.**
 	- ***Next step:*** Try on the dress today when your sister arrives.
 	- ***AW:*** 
 
-- **[[(2026 lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
+- **[[(lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
 	- ***State of things:*** Finished and gifted per Jul 20's note, but the project file still shows active with no completion marked. Unchanged since yesterday's brief flagged it.
 	- ***Last action:*** Jun 12 (file) — body section completed. Jul 20 (per annotation) — finished and gifted.
 	- ***Next step:*** Update the project status to complete.
@@ -63,7 +63,7 @@ LYAi course remains the only active learning track, stalled 24 days. No daily no
 
 1. **[[(E&P wedding outfit) pick out outfit for E&P wedding|E&P outfit]]** — try on the borrowed dress today when your sister arrives. She leaves Sunday.
 2. **August Timeline** — file it as a real project and reach out to Spring on monitoring feasibility. Two days out from the Jul 24 refund window.
-3. **[[(2026 lou stash cardigan) knit cardigan for Lou|Lou cardigan]]** — update the project status to complete now that it's finished and gifted.
+3. **[[(lou stash cardigan) knit cardigan for Lou|Lou cardigan]]** — update the project status to complete now that it's finished and gifted.
 4. **LYAi course** — pick a track, or clear the two unread AI Exchange editions.
 
 # Inbox Status

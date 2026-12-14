@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0017
 nickname: home declutter
-folder-name: home_declutter-2606
+slug: home_declutter_P0017
 status: complete
 start-date: 2026-06-12
 end-date: 2026-06-17

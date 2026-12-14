@@ -27,7 +27,7 @@ Today is **Monday June 29, 2026.**
 	- ***Next step:*** Check return policies on the 12th Tribe options. The window to order, try, and return if needed is getting shorter.
 	- ***AW:*** 
 
-- **[[(2026 lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
+- **[[(lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
 	- ***State of things:*** Body is complete. No purl row before the edge — significant curl. I-cord ruled out (wrong plane). Alternative edging still needed. No progress in 17 days.
 	- ***Last action:*** Body section completed.
 	- ***Next step:*** Research edging alternatives — garter border, folded hem, or picot bind-off.

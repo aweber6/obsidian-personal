@@ -1,14 +1,20 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0028
 nickname: mohair wedding shrug
-folder-name: mohair_wedding_shrug-2607
-status: active
+slug: mohair_wedding_shrug_P0028
+status: discontinued
 start-date: 2026-07-27
-end-date: 
+end-date:
 area:
   - "[[Knitting]]"
 effort:
+---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
 ---
 
 ## Pattern

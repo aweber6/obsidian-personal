@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0006
 nickname: lou office decor
-folder-name: lou_office_decor-2604
+slug: lou_office_decor_P0006
 status: someday
 start-date: 2026-04-03
 end-date:
@@ -10,6 +11,12 @@ area:
   - "[[Lou]]"
 effort:
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

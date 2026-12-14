@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0002
 nickname: bday party
-folder-name: bday_party-2602
+slug: bday_party_P0002
 status: complete
 start-date: 2026-02-01
 end-date: 2026-04-18

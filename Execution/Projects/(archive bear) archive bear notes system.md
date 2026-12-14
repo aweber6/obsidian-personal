@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0013
 nickname: archive bear
-folder-name: archive_bear-2606
+slug: archive_bear_P0013
 status: complete
 start-date: 2026-06-04
 end-date: 2026-06-22

@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0018
 nickname: living room art
-folder-name: living_room_art-2606
+slug: living_room_art_P0018
 status: someday
 start-date: 2026-06-12
 end-date:
@@ -10,6 +11,12 @@ area:
   - "[[Home Decor]]"
 effort: "[[Apartment Refresh 2026]]"
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

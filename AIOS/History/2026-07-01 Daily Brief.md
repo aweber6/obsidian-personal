@@ -28,7 +28,7 @@ Today is **Wednesday July 1, 2026.**
 	- ***Next step:*** Check return policies on the 12th Tribe options and make a call. Wedding is Aug 7, 37 days out.
 	- ***AW:*** 
 
-- **[[(2026 lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
+- **[[(lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
 	- ***State of things:*** Body is complete. No purl row before the edge caused significant curl. I-cord ruled out (wrong plane). Alternative edging still needed. No progress in 19 days.
 	- ***Last action:*** Body section completed.
 	- ***Next step:*** Research edging alternatives — garter border, folded hem, or picot bind-off.

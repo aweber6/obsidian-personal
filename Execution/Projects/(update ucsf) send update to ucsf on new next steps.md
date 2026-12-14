@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0012
 nickname: update ucsf
-folder-name: update_ucsf-2605
+slug: update_ucsf_P0012
 status: complete
 start-date: 2026-05-13
 end-date: 2026-06-22

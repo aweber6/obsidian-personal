@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0009
 nickname: new macbook
-folder-name: new_macbook-2604
+slug: new_macbook_P0009
 status: complete
 start-date: 2026-04-23
 end-date: 2026-05-21

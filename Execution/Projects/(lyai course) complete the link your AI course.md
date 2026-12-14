@@ -1,15 +1,21 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0025
 nickname: lyai course
-folder-name: lyai_course-2606
-status: on-hold
+slug: lyai_course_P0025
+status: someday
 start-date: 2026-06-20
 end-date:
 area:
   - "[[Personal Workflows]]"
   - "[[AI Exploration]]"
 effort: "[[Build Personal Vault AI Playbooks]]"
+---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
 ---
 
 ## Context

@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
-nickname: E&P wedding outfit
-folder-name: E&P_wedding_outfit-2606
+project-id: P0014
+nickname: e&p wedding outfit
+slug: e&p_wedding_outfit_P0014
 status: Complete
 start-date: 2026-06-10
 end-date: 2026-07-29

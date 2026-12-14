@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0027
 nickname: joslyn parents visit prep
-folder-name: joslyn_parents_visit_prep-2607
+slug: joslyn_parents_visit_prep_P0027
 status: complete
 start-date: 2026-07-27
 end-date: 2026-08-27

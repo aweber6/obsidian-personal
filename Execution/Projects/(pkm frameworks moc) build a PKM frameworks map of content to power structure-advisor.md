@@ -1,15 +1,21 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0029
 nickname: pkm frameworks moc
-folder-name: pkm_frameworks_moc-2607
-status: on-hold
+slug: pkm_frameworks_moc_P0029
+status: discontinued
 start-date: 2026-07-27
 end-date:
 area:
   - "[[Personal Workflows]]"
   - "[[AI Exploration]]"
 effort: "[[Build Personal Vault AI Playbooks]]"
+---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
 ---
 
 ## Context

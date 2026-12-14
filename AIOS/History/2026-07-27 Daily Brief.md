@@ -28,7 +28,7 @@ Today is **Monday July 27, 2026.**
 	- ***Next step:*** Confirm with your sister whether the dress fit — if not, the shortlist needs revisiting fast, only 11 days left.
 	- ***AW:*** I got the dress from my sister before she left. I would like to try it on still to make sure it works and then I will want to start building out the full outfit to see if there are any pieces I still need to get (shoes, spanx, etc.)
 
-- **[[(2026 lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
+- **[[(lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
 	- ***State of things:*** Finished and gifted per Jul 20's annotation, but the file still shows active with no completion marked. Flagged for a full week now, five briefs running.
 	- ***Last action:*** Jun 12 (file) — body section completed. Jul 20 (per annotation) — finished and gifted.
 	- ***Next step:*** Update the project status to complete.
@@ -61,7 +61,7 @@ AI Exchange edition 193 (Jul 14) is now 13 days unread; edition 194 (Jul 21) is 
 
 1. **[[(E&P wedding outfit) pick out outfit for E&P wedding|E&P outfit]]** — find out if the dress fit before your sister left; if not, move fast on the shortlist. 11 days to the wedding.
 2. **Spring Fertility waiver** — sign it. Three days overdue past the reminder.
-3. **[[(2026 lou stash cardigan) knit cardigan for Lou|Lou cardigan]]** — update the project status to complete.
+3. **[[(lou stash cardigan) knit cardigan for Lou|Lou cardigan]]** — update the project status to complete.
 4. **LYAi course** — pick a track after 29 days stalled.
 
 # Inbox Status

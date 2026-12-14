@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0023
 nickname: vault entry playbook
-folder-name: vault_entry_playbook-2606
+slug: vault_entry_playbook_P0023
 status: discontinued
 start-date: 2026-06-12
 end-date:
@@ -10,6 +11,11 @@ area:
   - "[[Personal Workflows]]"
   - "[[AI Exploration]]"
 effort: "[[Build Personal Vault AI Playbooks]]"
+---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
 ---
 
 ## Context

@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0001
 nickname: lou stash cardigan
-folder-name: lou_stash_cardigan-2601
+slug: lou_stash_cardigan_P0001
 status: complete
 start-date: 2026-01-10
 end-date:

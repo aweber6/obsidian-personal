@@ -1,15 +1,22 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0016
 nickname: complexity calc
-folder-name: complexity_calc-2606
-status: on-hold
+slug: complexity_calc_P0016
+status: discontinued
 start-date: 2026-06-12
 end-date:
 area:
   - "[[Personal Workflows]]"
 effort: "[[Build Agentic Meal Planning System]]"
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

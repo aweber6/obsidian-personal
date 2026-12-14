@@ -1,14 +1,21 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0030
 nickname: maternity leave
-folder-name: maternity_leave-2610
+slug: maternity_leave_P0030
 status: active
 start-date: 2026-10-10
 end-date:
 area:
 effort:
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 test

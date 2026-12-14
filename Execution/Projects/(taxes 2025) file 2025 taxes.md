@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0004
 nickname: taxes 2025
-folder-name: taxes_2025-2603
+slug: taxes_2025_P0004
 status: complete
 start-date: 2026-03-14
 end-date: 2026-04-08

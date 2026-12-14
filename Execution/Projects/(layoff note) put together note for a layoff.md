@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0005
 nickname: layoff note
-folder-name: layoff_note-2604
+slug: layoff_note_P0005
 status: someday
 start-date: 2026-04-03
 end-date:
@@ -10,6 +11,12 @@ area:
   - "[[Career]]"
 effort:
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

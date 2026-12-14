@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0008
 nickname: weasley vest
-folder-name: weasley_vest-2604
+slug: weasley_vest_P0008
 status: complete
 start-date: 2026-04-12
 end-date: 2026-04-23

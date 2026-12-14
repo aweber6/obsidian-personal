@@ -28,7 +28,7 @@ Today is **Tuesday July 21, 2026.**
 	- ***Next step:*** Try on the borrowed dress when your sister arrives Wednesday.
 	- ***AW:*** 
 
-- **[[(2026 lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
+- **[[(lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
 	- ***State of things:*** Functionally done — per Monday's note it's finished and already given to Lou. The project file itself hasn't been updated though; it still shows active with no completion marked.
 	- ***Last action:*** Jun 12 (file) — body section completed. Jul 20 (per annotation) — finished and gifted.
 	- ***Next step:*** Update the project status to complete, and check whether the loose stitch counts in the Jul 11 daily note are worth filing anywhere before they're lost.
@@ -63,7 +63,7 @@ LYAi course remains the only active learning track, stalled 23 days. No daily no
 
 1. **[[(E&P wedding outfit) pick out outfit for E&P wedding|E&P outfit]]** — try on the borrowed dress when your sister arrives Wednesday. Narrow window before she leaves Sunday, and the wedding is 17 days out.
 2. **August Timeline** — file it as a real project and reach out to Spring on monitoring feasibility. The Jul 24 refund window is 3 days out and is the actual forcing function here.
-3. **[[(2026 lou stash cardigan) knit cardigan for Lou|Lou cardigan]]** — update the project status to complete now that it's finished and gifted.
+3. **[[(lou stash cardigan) knit cardigan for Lou|Lou cardigan]]** — update the project status to complete now that it's finished and gifted.
 4. **LYAi course** — pick a track (videos or checklist) after 23 days stalled.
 
 # Inbox Status

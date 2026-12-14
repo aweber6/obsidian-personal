@@ -1,9 +1,10 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0020
 nickname: recipe database
-folder-name: recipe_database-2606
-status: on-hold
+slug: recipe_database_P0020
+status: discontinued
 start-date: 2026-06-12
 end-date:
 area:
@@ -11,6 +12,12 @@ area:
   - "[[AI Exploration]]"
 effort: "[[Build Agentic Meal Planning System]]"
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

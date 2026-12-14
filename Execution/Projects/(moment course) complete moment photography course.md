@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0007
 nickname: moment course
-folder-name: moment_course-2604
+slug: moment_course_P0007
 status: someday
 start-date: 2026-04-03
 end-date:
@@ -10,6 +11,12 @@ area:
   - "[[Photography]]"
 effort:
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

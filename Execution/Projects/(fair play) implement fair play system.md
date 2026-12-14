@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0003
 nickname: fair play
-folder-name: fair_play-2602
+slug: fair_play_P0003
 status: complete
 start-date: 2026-02-01
 end-date: 2026-05-09

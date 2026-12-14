@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0026
 nickname: ivf prep
-folder-name: ivf_prep-2607
+slug: ivf_prep_P0026
 status: complete
 start-date: 2026-07-27
 end-date: 2026-08-16

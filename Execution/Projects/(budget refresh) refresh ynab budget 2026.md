@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
+project-id: P0010
 nickname: budget refresh
-folder-name: budget_refresh-2605
+slug: budget_refresh_P0010
 status: on-hold
 start-date: 2026-05-07
 end-date:
@@ -10,6 +11,12 @@ area:
   - "[[Budgeting]]"
 effort: "[[Establish Financial Foundation]]"
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

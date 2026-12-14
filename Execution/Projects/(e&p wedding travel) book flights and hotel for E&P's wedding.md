@@ -1,8 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
-nickname: E&P Wedding Travel
-folder-name: E&P_Wedding_Travel-2606
+project-id: P0015
+nickname: e&p wedding travel
+slug: e&p_wedding_travel_P0015
 status: complete
 start-date: 2026-06-10
 end-date: 2026-06-21

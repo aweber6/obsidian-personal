@@ -28,7 +28,7 @@ Today is **Saturday July 25, 2026.**
 	- ***Next step:*** Try on the dress today — last chance before she leaves.
 	- ***AW:*** 
 
-- **[[(2026 lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
+- **[[(lou stash cardigan) knit cardigan for Lou|Lou Stash Cardigan]]:** Active | Last touched Jun 12
 	- ***State of things:*** Finished and gifted per Jul 20's annotation, but the project file still shows active with no completion marked. Flagged three briefs running (Jul 21–23) before yesterday's gap, and it's still open today.
 	- ***Last action:*** Jun 12 (file) — body section completed. Jul 20 (per annotation) — finished and gifted.
 	- ***Next step:*** Update the project status to complete.
@@ -62,7 +62,7 @@ No daily notes exist from the last 7 days apart from yesterday's (recipe + clini
 
 1. **[[(E&P wedding outfit) pick out outfit for E&P wedding|E&P outfit]]** — try on the dress today. Sister leaves tomorrow.
 2. **Spring Fertility waiver** — review and sign the e-signed waiver sent last night.
-3. **[[(2026 lou stash cardigan) knit cardigan for Lou|Lou cardigan]]** — update the project status to complete.
+3. **[[(lou stash cardigan) knit cardigan for Lou|Lou cardigan]]** — update the project status to complete.
 4. **LYAi course** — pick a track after 27 days stalled, or clear the AI Exchange/LYAi backlog.
 
 # Inbox Status
