@@ -1,6 +1,6 @@
 ---
 type: visit-reference
-visit-status: upcoming
+visit-status: complete
 destination:
   - San Francisco
 date-start: 2026-09-25

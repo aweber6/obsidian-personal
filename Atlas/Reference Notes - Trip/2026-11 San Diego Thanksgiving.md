@@ -1,6 +1,6 @@
 ---
 type: trip-reference
-trip-status: upcoming
+trip-status: complete
 destination: San Diego
 date-start: 2026-11-25
 date-end: 2026-11-30

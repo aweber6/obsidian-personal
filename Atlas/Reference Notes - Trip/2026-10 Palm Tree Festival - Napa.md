@@ -1,6 +1,6 @@
 ---
 type: trip-reference
-trip-status: upcoming
+trip-status: complete
 destination: Napa
 date-start: 2026-10-02
 date-end: 2026-10-03
