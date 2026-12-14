@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: budget refresh
 folder-name: budget_refresh-2605

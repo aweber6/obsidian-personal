@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: weasley vest
 folder-name: weasley_vest-2604

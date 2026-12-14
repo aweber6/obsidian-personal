@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: vault structure playbook
 folder-name: vault_structure_playbook-2606

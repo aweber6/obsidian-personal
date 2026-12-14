@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: mohair wedding shrug
 folder-name: mohair_wedding_shrug-2607

@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: recipe decomp
 folder-name: recipe_decomp-2606

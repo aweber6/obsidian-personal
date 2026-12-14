@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: moment course
 folder-name: moment_course-2604

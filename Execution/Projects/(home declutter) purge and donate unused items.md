@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: home declutter
 folder-name: home_declutter-2606

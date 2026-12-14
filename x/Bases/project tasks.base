@@ -1,0 +1,26 @@
+views:
+  - type: table
+    name: Tasks
+    filters:
+      and:
+        - type == "task"
+        - project == this.file.asLink()
+    groupBy:
+      property: when
+      direction: ASC
+    groupOrder:
+      - Inbox
+      - Today
+      - Upcoming
+      - Anytime
+      - Someday
+      - Complete
+    order:
+      - things-link
+      - file.name
+      - when
+      - context
+    columnSize:
+      note.things-link: 121
+      file.name: 552
+      note.when: 83

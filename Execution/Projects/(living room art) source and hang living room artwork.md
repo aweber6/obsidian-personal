@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: living room art
 folder-name: living_room_art-2606

@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: lou office decor
 folder-name: lou_office_decor-2604

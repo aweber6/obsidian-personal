@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: recipe database
 folder-name: recipe_database-2606

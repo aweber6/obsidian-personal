@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: lyai course
 folder-name: lyai_course-2606

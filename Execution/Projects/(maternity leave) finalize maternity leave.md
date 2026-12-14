@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: maternity leave
 folder-name: maternity_leave-2610

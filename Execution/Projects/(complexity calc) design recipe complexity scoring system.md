@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: complexity calc
 folder-name: complexity_calc-2606

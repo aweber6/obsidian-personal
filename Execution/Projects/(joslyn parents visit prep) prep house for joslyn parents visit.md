@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: joslyn parents visit prep
 folder-name: joslyn_parents_visit_prep-2607

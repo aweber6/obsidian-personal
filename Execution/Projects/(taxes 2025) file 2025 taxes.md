@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: taxes 2025
 folder-name: taxes_2025-2603

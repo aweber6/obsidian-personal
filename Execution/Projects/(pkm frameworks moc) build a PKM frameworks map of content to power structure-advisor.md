@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: pkm frameworks moc
 folder-name: pkm_frameworks_moc-2607

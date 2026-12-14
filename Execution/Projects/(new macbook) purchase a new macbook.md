@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: new macbook
 folder-name: new_macbook-2604

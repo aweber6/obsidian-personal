@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: archive bear
 folder-name: archive_bear-2606

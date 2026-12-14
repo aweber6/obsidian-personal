@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: fair play
 folder-name: fair_play-2602

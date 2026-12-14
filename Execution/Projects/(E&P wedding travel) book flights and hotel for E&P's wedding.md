@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: E&P Wedding Travel
 folder-name: E&P_Wedding_Travel-2606

@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: lou stash cardigan
 folder-name: lou_stash_cardigan-2601

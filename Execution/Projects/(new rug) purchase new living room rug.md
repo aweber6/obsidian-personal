@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: new rug
 folder-name: new_rug-2606

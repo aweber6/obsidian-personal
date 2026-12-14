@@ -1,4 +1,5 @@
 ---
+home: "[[Home]]"
 type: project
 nickname: layoff note
 folder-name: layoff_note-2604
