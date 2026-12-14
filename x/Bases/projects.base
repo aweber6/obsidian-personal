@@ -9,8 +9,6 @@ views:
       property: status
       direction: ASC
     groupOrder:
-      - waiting-fore
-      - Active
       - active
       - waiting-for
       - on-hold

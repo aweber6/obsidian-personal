@@ -12,6 +12,11 @@ area:
 effort:
 ---
 
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 Prep for the Joslyn parents visit ([[2026-07 Joslyn Parents]], upcoming July 30–Aug 2, 2026). Separate from the visit note itself, which tracks itinerary and activities — this project is just the logistics of getting the house and meals ready before they arrive.

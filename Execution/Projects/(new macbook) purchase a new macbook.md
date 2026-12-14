@@ -11,6 +11,12 @@ area:
   - "[[Purchases]]"
 effort:
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

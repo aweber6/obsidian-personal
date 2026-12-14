@@ -11,6 +11,12 @@ area:
   - "[[Knitting]]"
 effort:
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
  # Pattern
 ## Inspirations
 Stash sweater: https://www.instagram.com/reel/DLqB59fJIno/?igsh=dXY1cnMxZG50aGNs

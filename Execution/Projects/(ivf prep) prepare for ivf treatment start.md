@@ -12,6 +12,11 @@ area:
 effort:
 ---
 
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 Alex and Lou are pursuing IVF. This project covers decisions, appointments, and admin from now through the baseline appointment and start of stims/monitoring — the treatment cycle itself (stims, monitoring, retrieval, transfer) is a separate future project.

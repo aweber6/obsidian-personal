@@ -12,6 +12,11 @@ area:
 effort: "[[2026-08 Portland Planning]]"
 ---
 
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

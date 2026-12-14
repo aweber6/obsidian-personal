@@ -12,6 +12,11 @@ area:
 effort:
 ---
 
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 Because I am switching over to Obsidian from Bear, I am not importing any of the old notes and instead want the archived in a way that I can still refer back to them and transfer any data into obsidian as needed. Much of this work will need to be understanding how bear will work without paying for bear pro which was what supported syncing - can/should I continue to use the bear app without syncing and/or do I want to split up the work and personal vaults across the two computers
 

@@ -11,6 +11,12 @@ area:
   - "[[Knitting]]"
 effort:
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Pattern
 74 sts cast on (17.5in)
 - 38 sts for neck

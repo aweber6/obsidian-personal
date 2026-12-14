@@ -11,6 +11,12 @@ area:
   - "[[TTC]]"
 effort:
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

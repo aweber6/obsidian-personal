@@ -11,6 +11,12 @@ area:
   - "[[Lou]]"
 effort:
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

@@ -11,6 +11,12 @@ area:
   - "[[Home Decor]]"
 effort: "[[Apartment Refresh 2026]]"
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

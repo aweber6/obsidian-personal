@@ -11,6 +11,12 @@ area:
   - "[[Friends & Family]]"
 effort:
 ---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
+---
+
 ## Context
 
 ---

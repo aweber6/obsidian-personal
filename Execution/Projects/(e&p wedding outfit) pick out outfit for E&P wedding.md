@@ -4,12 +4,17 @@ type: project
 project-id: P0014
 nickname: e&p wedding outfit
 slug: e&p_wedding_outfit_P0014
-status: Complete
+status: complete
 start-date: 2026-06-10
 end-date: 2026-07-29
 area:
   - "[[Travel]]"
 effort: "[[2026-08 Portland Planning]]"
+---
+
+>[!Done]+ Tasks
+>![[project tasks.base]]
+
 ---
 
 ## Context
