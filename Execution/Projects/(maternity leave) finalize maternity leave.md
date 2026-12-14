@@ -9,6 +9,7 @@ start-date: 2026-10-10
 end-date:
 area:
 effort:
+order: "3"
 ---
 
 >[!Done]+ Tasks
