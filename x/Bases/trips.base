@@ -1,0 +1,49 @@
+formulas:
+  start: if(note["trip-start"].isEmpty(), note["date-start"], note["trip-start"])
+  end: if(note["trip-end"].isEmpty(), note["date-end"], note["trip-end"])
+properties:
+  formula.start:
+    displayName: trip-start
+  formula.end:
+    displayName: trip-end
+views:
+  - type: table
+    name: Upcoming
+    filters:
+      and:
+        - type == "project"
+        - '!note["trip-start"].isEmpty()'
+        - status != "complete"
+        - status != "discontinued"
+    order:
+      - file.name
+      - status
+      - trip-start
+      - trip-end
+      - destination
+      - travel-companions
+    sort:
+      - property: trip-start
+        direction: ASC
+    columnSize:
+      file.name: 544
+  - type: table
+    name: Complete
+    filters:
+      or:
+        - and:
+            - type == "trip-reference"
+            - note["trip-status"] == "complete"
+        - and:
+            - type == "project"
+            - '!note["trip-start"].isEmpty()'
+            - status == "complete"
+    order:
+      - file.name
+      - formula.start
+      - formula.end
+      - destination
+      - travel-companions
+    sort:
+      - property: formula.start
+        direction: DESC

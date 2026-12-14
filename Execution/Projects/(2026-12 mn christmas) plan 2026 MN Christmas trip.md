@@ -10,8 +10,9 @@ effort:
 status: active
 start-date: 2026-12-14
 end-date:
-order:
+order: "2"
 destination:
+  - Zumbrota
 trip-start: 2026-12-22
 trip-end: 2026-12-30
 travel-companions:

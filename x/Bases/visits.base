@@ -1,0 +1,47 @@
+formulas:
+  start: if(note["visit-start"].isEmpty(), note["date-start"], note["visit-start"])
+  end: if(note["visit-end"].isEmpty(), note["date-end"], note["visit-end"])
+properties:
+  formula.start:
+    displayName: visit-start
+  formula.end:
+    displayName: visit-end
+views:
+  - type: table
+    name: Upcoming
+    filters:
+      and:
+        - type == "project"
+        - '!note["visit-start"].isEmpty()'
+        - status != "complete"
+        - status != "discontinued"
+    order:
+      - file.name
+      - status
+      - visit-start
+      - visit-end
+      - visitors
+    sort:
+      - property: visit-start
+        direction: ASC
+    columnSize:
+      file.name: 554
+  - type: table
+    name: Complete
+    filters:
+      or:
+        - and:
+            - type == "visit-reference"
+            - note["visit-status"] == "complete"
+        - and:
+            - type == "project"
+            - '!note["visit-start"].isEmpty()'
+            - status == "complete"
+    order:
+      - file.name
+      - formula.start
+      - formula.end
+      - visitors
+    sort:
+      - property: formula.start
+        direction: ASC

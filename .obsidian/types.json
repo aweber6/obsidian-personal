@@ -13,6 +13,8 @@
     "end-date": "date",
     "area": "multitext",
     "trip-start": "date",
-    "trip-end": "date"
+    "trip-end": "date",
+    "visit-start": "date",
+    "visit-end": "date"
   }
 }

@@ -10,7 +10,7 @@ effort:
 status: active
 start-date: 2026-07-14
 end-date:
-order:
+order: "1"
 ---
 
 >[!Done]+ Tasks

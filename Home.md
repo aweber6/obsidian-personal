@@ -16,20 +16,10 @@
 >[!success]- **[Year at a glance](https://docs.google.com/spreadsheets/u/1/d/1lQF-xTdK9_ovgGyZnhdDc_owK-_O8-FKitJq7QWVXWU/edit?gid=1104516055#gid=1104516055)**
 
 > [!note]+ Trips
->```dataview
->TABLE trip-start
->FROM "Execution/Projects"
->WHERE type = "project" AND trip-start AND !contains(list("complete", "discontinued"), status)
->SORT trip-start ASC
->```
+> ![[trips.base#Upcoming]]
 
 > [!example]+ Visits
->```dataview
->TABLE date-start
->FROM "Atlas/Reference Notes - Visit"
->WHERE type = "visit-reference" AND visit-status = "upcoming"
->SORT date-start ASC
->```
+> ![[visits.base#Upcoming]]
 
 > [!Cite]+ Appointments
 >```dataview

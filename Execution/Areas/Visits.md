@@ -4,20 +4,10 @@ domain: travel & visits
 ---
 ## Visit List
 >[!done]+ Upcoming
->```dataview
->TABLE visit-status, date-start, date-end
->FROM "Atlas/Reference Notes - Visit"
->WHERE type = "visit-reference" AND visit-status = "upcoming"
->SORT date-start ASC
->```
+>![[visits.base#Upcoming]]
 
 >[!cite]- Complete
->```dataview
->TABLE visit-status, date-start, date-end
->FROM "Atlas/Reference Notes - Visit"
->WHERE type = "visit-reference" AND visit-status = "complete"
->SORT date-start ASC
->```
+>![[visits.base#Complete]]
 
 ---
 

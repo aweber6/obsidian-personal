@@ -10,7 +10,7 @@ effort:
 status: active
 start-date: 2026-12-14
 end-date:
-order:
+order: "1"
 destination:
 trip-start: 2026-12-30
 trip-end: 2026-12-08
