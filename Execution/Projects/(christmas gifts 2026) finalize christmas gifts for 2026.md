@@ -17,26 +17,26 @@ order: "1"
 
 ---
 - [ ] Louis
-- [ ] Mom
-	- [x] Owala
-	- [x] Purse
-- [x] Dad
-	- [x] Kindle
 - [ ] Erica
 	- Mixing bowls for Kitchen aid
 	- Funnel for Kitchen aid mixing bowls
 - [ ] Lloyd
+- [ ] Zack & Hayley
 - [ ] Nick
 - [ ] Sam
 - [ ] Mark
 - [ ] Mary Lisa
-- [ ] Zimo
+- [x] Mom
+	- [x] Owala
+	- [x] Purse
+- [x] Dad
+	- [x] Kindle
+- [x] Zimo
 	- Mermaid Tail
 	- Play place
-- [ ] Chizzy
+- [x] Chizzy
 	- Mermaid Tail
 	- Play place
-- [ ] Zack & Hayley
 
 ---
 ## Notes
