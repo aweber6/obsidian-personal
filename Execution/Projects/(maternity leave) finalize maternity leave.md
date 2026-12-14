@@ -14,20 +14,8 @@ effort:
 >[!Done]+ Tasks
 >![[project tasks.base]]
 
----
+## Links
 
-## Context
-
-test
-
----
-## Outputs
-
----
-## Quick Start
-
----
-## Environment
 
 ---
 ## Support Notes
@@ -36,5 +24,5 @@ TABLE
 FROM "Atlas/Support Notes - Project"
 WHERE project = this.file.link
 ```
----
+
 
