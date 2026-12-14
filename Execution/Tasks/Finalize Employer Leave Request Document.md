@@ -1,6 +1,6 @@
 ---
 type: task
-when: Anytime
+when: Upcoming
 context: Computer
 project: "[[(maternity leave) finalize maternity leave]]"
 project-id: P0030

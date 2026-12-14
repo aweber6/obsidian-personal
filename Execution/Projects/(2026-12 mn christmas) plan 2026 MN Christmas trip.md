@@ -26,30 +26,31 @@ travel-companions:
 
 ## Flights
 ### Departure
-* Airline:
-* Airport: 
-* Date:
-* Departure Time:
-* Arrival Time:
-* Duration: 
-* Flight #: 
-* Confirmation #:
-* Baggage allowance: 
-* Email Confirmation:
+* Airline: Sun Country
+* Airport: SFO → MSP (Terminal 2)
+* Date: Tuesday 12/22/2026
+* Departure Time: **6:14 PM**
+* Arrival Time: **11:49 PM**
+* Duration: 3h 35m
+* Flight #: SY 396
+* Confirmation #: CDNP9R
+* Baggage Allowance: **Personal Item**
+* Email Confirmation: https://mail.google.com/mail/u/0/#all/1a1e2bf61c17db27
 
 ### Arrival
-* Airline:
-* Airport: 
-* Date:
-* Departure Time: 
-* Arrival Time: 
-* Duration: 
-* Flight #: 
-* Confirmation #:
-* Baggage allowance: 
-* Email Confirmation:
+* Airline: Delta
+* Airport: MSP → LHR
+* Date: Wednesday 12/30/2026
+* Departure Time: **5:10 PM**
+* Arrival Time: **7:05 AM** (Thursday 12/31/2026)
+* Duration: 7h 55m
+* Flight #: DL 10
+* Confirmation #: HA4XIN
+* Baggage Allowance: **Personal Item + Carry-On + 1 Checked Bag**
+* Email Confirmation: https://mail.google.com/mail/u/0/#all/1a1e2da825ecbb45
 
 ## Itinerary
+[NOTE] | [Christmas Schedule](https://www.icloud.com/notes/05b8wDuREroUp4U6shZ2C1mng#Christmas_schedule)
 
 | Day   | Plan | Notes |
 | ----- | ---- | ----- |
