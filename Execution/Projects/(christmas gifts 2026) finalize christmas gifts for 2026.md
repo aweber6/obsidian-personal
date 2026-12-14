@@ -24,7 +24,7 @@ order:
 	- [x] Kindle
 - [ ] Erica
 	- Mixing bowls for Kitchen aid
-	- Funnel for Kitchen
+	- Funnel for Kitchen aid mixing bowls
 - [ ] Lloyd
 - [ ] Nick
 - [ ] Sam
