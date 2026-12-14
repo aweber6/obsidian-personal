@@ -1,9 +1,9 @@
 ---
 home: "[[Home]]"
 type: project
-project-id: P0039
-nickname: 2026 mn christmas
-slug: 2026_mn_christmas_P0039
+project-id: P0040
+nickname: 2027-01 uk new years
+slug: 2027-01_uk_new_years_P0040
 area:
   - "[[Travel]]"
 effort:
@@ -12,8 +12,8 @@ start-date: 2026-12-14
 end-date:
 order:
 destination:
-trip-start: 2026-12-22
-trip-end: 2026-12-30
+trip-start: 2026-12-30
+trip-end: 2026-12-08
 travel-companions:
   - "[[Lou]]"
 ---
@@ -48,6 +48,10 @@ travel-companions:
 * Baggage allowance: 
 * Email Confirmation:
 
+## Trains
+- **Train Options:**
+	- M - 8:30a - 12:38p
+	- W - 4:30p - 10:15p   OR   T - 9:00a - 1:10p
 ## Accommodation
 * Hotel: 
 * Address:
@@ -64,28 +68,6 @@ travel-companions:
 | Day 2 |      |       |
 ## Places to Visit
 
-## Packing List
-- [ ] Clothes
-- [ ] Toiletries
-- [ ] Rings + Jewelry
-- [ ] Laundry bag
-- [ ] Water bottle
-- [ ] Sunglasses
-- [ ] Sun screen
-- [ ] Zbiotics
-- [ ] License
-- [ ] Extra battery + watch charger
-- [ ] iPad
-- [ ] Kindle
-- [ ] Headphones
-- [ ] Camera Lenses
-- [ ] Travel pillow
-- [ ] Sleep mask
-- [ ] Sudafed
-- [ ] Passport
-- [ ] Universal Outlet converter
-- [ ] Cash
-
 ## Before Travel Checklists
 ### Night Before
 - [ ] Charge Computer
@@ -95,14 +77,6 @@ travel-companions:
 - [ ] Charge Watch
 - [ ] Charge Phone
 - [ ] Charge Extra Battery
-### Day of
-- [ ] Take out garbage
-- [ ] Water plants
-- [ ] Clean out refrigerator
-- [ ] Parking pass for genentech
-- [ ] T-mobile phone plan
-- [ ] Turn off lights
-- [ ] Turn off air conditioning
 
 ---
 
