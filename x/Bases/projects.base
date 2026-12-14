@@ -1,0 +1,46 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.hasProperty("status")
+        - type == "project"
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - waiting-fore
+      - Active
+      - active
+      - waiting-for
+      - on-hold
+      - someday
+      - complete
+    order:
+      - nickname
+      - order
+      - status
+      - file.name
+      - area
+      - effort
+      - end-date
+    sort:
+      - property: order
+        direction: ASC
+      - property: area
+        direction: DESC
+      - property: status
+        direction: ASC
+      - property: nickname
+        direction: DESC
+    columnSize:
+      note.nickname: 244
+      note.order: 70
+      note.area: 157
+      note.effort: 179
+      file.name: 598
+  - type: table
+    name: View
+  - type: table
+    name: View 2
+

@@ -1,32 +1,8 @@
- 
-> [!note]- **[[2026-11-21 Daily Brief]]**
 
-> [!cite]- **[[Effort List]]**
->```dataview
->TABLE area
->FROM "Execution/Efforts"
->WHERE type = "effort-map" AND status = "active"
->SORT area
->```
+> [!Error]+ Projects
+> ![[projects.base]]
 
-> [!Danger]+ Active Projects
->```dataview
->TABLE effort
->FROM "Execution/Projects"
->WHERE type = "project" AND status = "active"
->SORT effort DESC
->```
-
-> [!question]+ Projects Waiting-For
->```dataview
->TABLE nickname
->FROM "Execution/Projects"
->WHERE type = "project" AND status = "waiting-for"
->```
-
-> [!quote]- **[[Project Lists]]**
-
-> [!warning]+ Unprocessed Daily Notes
+> [!warning]- Unprocessed Daily Notes
 >```dataview
 >TABLE
 >FROM "Calendar"
