@@ -17,10 +17,10 @@
 
 > [!note]+ Trips
 >```dataview
->TABLE date-start
->FROM "Atlas/Reference Notes - Trip"
->WHERE type = "trip-reference" AND trip-status = "upcoming"
->SORT date-start ASC
+>TABLE trip-start
+>FROM "Execution/Projects"
+>WHERE type = "project" AND trip-start AND !contains(list("complete", "discontinued"), status)
+>SORT trip-start ASC
 >```
 
 > [!example]+ Visits

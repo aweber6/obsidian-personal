@@ -11,6 +11,8 @@
     "data-start": "date",
     "date": "datetime",
     "end-date": "date",
-    "area": "multitext"
+    "area": "multitext",
+    "trip-start": "date",
+    "trip-end": "date"
   }
 }
