@@ -2,8 +2,8 @@
 home: "[[Home]]"
 type: project
 project-id: P0035
-nickname: nursery rework
-slug: nursery_rework_P0035
+nickname: nursery rework orchestrator
+slug: nursery_rework_orchestrator_P0035
 area: []
 effort:
 status: active
@@ -14,6 +14,10 @@ order:
 
 >[!Done]+ Tasks
 >![[project tasks.base]]
+
+---
+## Links
+- [DECK] | [Nursery Planning](https://docs.google.com/presentation/d/1XXqYCMmlUtlFb6pZSTGDjwvkKQ-NNgVdB4Ksex_fTBY/edit?usp=sharing)
 
 ---
 - Murphy bed
