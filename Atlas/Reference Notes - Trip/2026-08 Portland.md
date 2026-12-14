@@ -1,10 +1,10 @@
 ---
 type: trip-reference
-trip-status: complete
+status: complete
 destination:
   - Portland
-date-start: 2026-08-07
-date-end: 2026-08-09
+trip-start: 2026-08-07
+trip-end: 2026-08-09
 travel-companions:
   - "[[Tugboats]]"
   - "[[Lou]]"

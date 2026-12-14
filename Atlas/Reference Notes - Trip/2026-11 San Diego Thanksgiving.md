@@ -1,9 +1,9 @@
 ---
 type: trip-reference
-trip-status: complete
+status: complete
 destination: San Diego
-date-start: 2026-11-25
-date-end: 2026-11-30
+trip-start: 2026-11-25
+trip-end: 2026-11-30
 travel-companions:
   - "[[Lou]]"
 ---

@@ -1,10 +1,10 @@
 ---
 type: trip-reference
-trip-status: complete
+status: complete
 destination:
   - Santa Barbara
-date-start: 2026-05-29
-date-end: 2026-05-31
+trip-start: 2026-05-29
+trip-end: 2026-05-31
 travel-companions:
   - "[[Tugboats]]"
   - "[[Lou]]"

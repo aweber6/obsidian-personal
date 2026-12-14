@@ -1,12 +1,12 @@
 ---
 type: trip-reference
-trip-status: complete
+status: complete
 destination:
   - Chicago
   - Iowa
   - Zumbrota
-date-start: 2026-07-11
-date-end: 2026-07-19
+trip-start: 2026-07-11
+trip-end: 2026-07-19
 travel-companions:
   - "[[Lou]]"
 ---

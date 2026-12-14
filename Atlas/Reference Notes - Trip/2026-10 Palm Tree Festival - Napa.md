@@ -1,9 +1,9 @@
 ---
 type: trip-reference
-trip-status: complete
+status: complete
 destination: Napa
-date-start: 2026-10-02
-date-end: 2026-10-03
+trip-start: 2026-10-02
+trip-end: 2026-10-03
 travel-companions:
   - "[[Lou]]"
 ---

@@ -15,10 +15,10 @@
 
 >[!success]- **[Year at a glance](https://docs.google.com/spreadsheets/u/1/d/1lQF-xTdK9_ovgGyZnhdDc_owK-_O8-FKitJq7QWVXWU/edit?gid=1104516055#gid=1104516055)**
 
-> [!note]+ Trips
+> [!note]+ **[[Travel]]**
 > ![[trips.base#Upcoming]]
 
-> [!example]+ Visits
+> [!example]+ **[[Visits]]**
 > ![[visits.base#Upcoming]]
 
 > [!Cite]+ Appointments

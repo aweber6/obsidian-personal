@@ -1,10 +1,10 @@
 ---
 type: trip-reference
-trip-status: complete
+status: complete
 destination:
   - Twain Harte
-date-start: 2026-07-02
-date-end: 2026-07-05
+trip-start: 2026-07-02
+trip-end: 2026-07-05
 travel-companions:
   - "[[Hayley]]"
   - "[[Zack]]"

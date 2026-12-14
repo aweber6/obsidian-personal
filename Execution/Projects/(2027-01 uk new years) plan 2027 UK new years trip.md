@@ -12,6 +12,8 @@ start-date: 2026-12-14
 end-date:
 order: "1"
 destination:
+  - London
+  - Edinburgh
 trip-start: 2026-12-30
 trip-end: 2026-12-08
 travel-companions:

@@ -1,10 +1,10 @@
 ---
 type: visit-reference
-visit-status: complete
+status: complete
 destination:
   - San Francisco
-date-start: 2026-07-30
-date-end: 2026-08-02
+visit-start: 2026-07-30
+visit-end: 2026-08-02
 visitors:
   - "[[Mary Lisa]]"
   - "[[Mark]]"

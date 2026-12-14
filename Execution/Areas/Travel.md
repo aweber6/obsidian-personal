@@ -2,12 +2,9 @@
 type: area-map
 domain: travel & visits
 ---
-## Trip List
->[!done]+ Upcoming
->![[trips.base#Upcoming]]
 
->[!cite]- Complete
->![[trips.base#Complete]]
+>[!done]+ Trip List
+>![[trips.base#All]]
 
 ---
 
