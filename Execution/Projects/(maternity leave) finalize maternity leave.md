@@ -15,7 +15,7 @@ effort:
 >![[project tasks.base]]
 
 ## Links
-
+[DOC] | [Employer Leave Request Template](https://docs.google.com/document/d/16w7XGTi02O8kpvOmYG70x-Fw52j64E5Tbm6qZoHvzEM/edit?usp=sharing)
 
 ---
 ## Support Notes
