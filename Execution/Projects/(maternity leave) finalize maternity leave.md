@@ -18,6 +18,11 @@ order: "3"
 ## Links
 [DOC] | [Employer Leave Request Template](https://docs.google.com/document/d/16w7XGTi02O8kpvOmYG70x-Fw52j64E5Tbm6qZoHvzEM/edit?usp=sharing)
 
+## UCSF
+- You can e-mail your pregnancy disability forms to obstetricssrvcsdisab@ucsf.edu or fax them to 415-353-3533
+- Forms will be sent back directly to you by e-mail for submission to any third parties. Please allow our office up to 5 business days to complete your request.
+
+
 ---
 ## Support Notes
 ```dataview

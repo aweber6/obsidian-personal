@@ -101,6 +101,23 @@ travel-companions:
 ---
 
 ## Notes
+Pants
+- Brown velvet
+- Black jeans
+- Leggings
+- yoga pants
+
+Shirts
+- Blue button down
+- AE long sleeves
+
+Shoes
+- slippers
+- Blue adidias (home)
+- black booties (home)
+
+
+
 
 >[!cite] Supporting Notes
 >```dataview
