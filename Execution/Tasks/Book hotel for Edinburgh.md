@@ -1,6 +1,6 @@
 ---
 type: task
-when: Anytime
+when: Complete
 context: Lou
 project: "[[(2027-01 uk new years) plan 2027 UK new years trip]]"
 project-id: P0040

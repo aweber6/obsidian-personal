@@ -1,7 +1,7 @@
 ---
 type: task
 when: Anytime
-context: Lou
+context: Computer
 project: "[[(baby arrival prep) birth logistics & new parent education]]"
 project-id: P0043
 due-date: 
