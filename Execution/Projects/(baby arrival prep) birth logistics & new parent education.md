@@ -16,7 +16,9 @@ order:
 >![[project tasks.base]]
 
 ---
-
+## Links:
+- [PDF] | [Birth Center Packet](https://womenshealth.ucsf.edu/sites/default/files/birth_center_packet_2024.pdf)
+---
 ## Notes
 
 >[!cite] Supporting Notes
