@@ -1,6 +1,6 @@
 ---
 type: task
-when: Upcoming
+when: Complete
 context: Errands
 project: "[[(maternity wardrobe) purchase maternity wardrobe]]"
 project-id: P0036

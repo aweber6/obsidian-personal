@@ -1,6 +1,6 @@
 ---
 type: task
-when: Today
+when: Complete
 context: Errands
 project: "[[(christmas gifts 2026) finalize christmas gifts for 2026]]"
 project-id: P0034
