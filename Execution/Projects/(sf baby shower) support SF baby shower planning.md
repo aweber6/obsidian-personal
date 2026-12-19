@@ -40,10 +40,11 @@ Invite list:
 21. Danelle + Jesse
 22. Alex + Tonya
 23. Ran + Jamin?
-24. Nick + Sam
-25. Mary Lisa + Mark
-26. Kyle + Godelyn
-27. Rob + Janet
+24. Ilia
+25. Nick + Sam
+26. Mary Lisa + Mark
+27. Kyle + Godelyn
+28. Rob + Janet
 
 Location Ideas:
 - https://www.peerspace.com/pages/listings/61f86ffebdb172000d3dba27?utm_source=copy_link&utm_campaign=listing_sharing
