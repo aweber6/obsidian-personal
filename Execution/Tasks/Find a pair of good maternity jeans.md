@@ -1,6 +1,6 @@
 ---
 type: task
-when: Anytime
+when: Complete
 context: Anywhere
 project: "[[(maternity wardrobe) purchase maternity wardrobe]]"
 project-id: P0036
