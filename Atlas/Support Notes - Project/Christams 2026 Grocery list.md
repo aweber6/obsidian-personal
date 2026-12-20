@@ -4,18 +4,18 @@ project: "[[(2026-12 mn christmas) plan 2026 MN Christmas trip]]"
 ---
 
 - Christmas Salad
-	- [ ] Spring Mix
-	- [ ] Pomogrante seeds
-	- [ ] Feta cheese
-	- [ ] Pistachios
-	- [ ] Champange Vineagar (bring from home)
+	- [x] Spring Mix
+	- [x] Pomogrante seeds
+	- [x] Feta cheese
+	- [x] Pistachios
+	- [x] Champange Vineagar (bring from home)
 	- [ ] Quality olive oil (could bring from home)
-	- [ ] Dijon Mustard
-	- [ ] Maple Syrup (ask permission from mom - 1tbsp)
-	- [ ] Salt
-	- [ ] Pepper
-	- [ ] Garlic powder
-	- [ ] Shallot
+	- [x] Dijon Mustard
+	- [x] Maple Syrup (ask permission from mom - 1tbsp)
+	- [x] Salt
+	- [x] Pepper
+	- [x] Garlic powder
+	- [x] Shallot
 - Scallion Pancakes + dipping sauce
 	- [ ] 2 cups (300 g) all-purpose flour
 	- [ ] 1/2 teaspoon salt
@@ -24,16 +24,26 @@ project: "[[(2026-12 mn christmas) plan 2026 MN Christmas trip]]"
 	- [ ] 1/4 cup + 2 tablespoons (50 g) all-purpose flour
 	- [ ] 1/4 cup peanut oil (or your favorite oil like olive oil, melted coconut oil, melted butter, or melted chicken fat etc.)
 	- [ ] 3/4 teaspoon salt
-	- [ ] 8 to 10 green onions , split down the middle and chopped (yield 1 cup)
+	- [x] 8 to 10 green onions , split down the middle and chopped (yield 1 cup)
 	- [ ] Vegetable oil for pan frying
-	- [ ] Dipping Sauce (Optional)
-	- [ ] 1 1/2 tablespoon soy sauce
-	- [ ] 1 tablespoon Chinkiang vinegar (or rice vinegar)
-	- [ ] 1/4 teaspoon sugar
+	- [x] 1 1/2 tablespoon soy sauce
+	- [x] 1 tablespoon Chinkiang vinegar (or rice vinegar)
+	- [x] 1/4 teaspoon sugar
 - Bubble tea
 	- [ ] Pearls
 	- [ ] Assam or decaf black tea
-	- [ ] boba straws
+	- [x] boba straws
 	- [ ] 
 - Norway cocktail
+	- [x] cranberries
+	- [x] cranberry juice
+	- [ ] aquavit
+	- [x] limes
+	- [x] soda water
+	- [x] fancy toothpicks
 - Lefsa
+	- [ ] need lefse
+	- [ ] salted butter
+	- [ ] cinnamon and sugar
+	- [ ] blueberries
+	- [ ] strawberries
