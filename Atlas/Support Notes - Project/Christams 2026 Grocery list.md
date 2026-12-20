@@ -1,0 +1,39 @@
+---
+type: project-support
+project: "[[(2026-12 mn christmas) plan 2026 MN Christmas trip]]"
+---
+
+- Christmas Salad
+	- [ ] Spring Mix
+	- [ ] Pomogrante seeds
+	- [ ] Feta cheese
+	- [ ] Pistachios
+	- [ ] Champange Vineagar (bring from home)
+	- [ ] Quality olive oil (could bring from home)
+	- [ ] Dijon Mustard
+	- [ ] Maple Syrup (ask permission from mom - 1tbsp)
+	- [ ] Salt
+	- [ ] Pepper
+	- [ ] Garlic powder
+	- [ ] Shallot
+- Scallion Pancakes + dipping sauce
+	- [ ] 2 cups (300 g) all-purpose flour
+	- [ ] 1/2 teaspoon salt
+	- [ ] 1/2 cup boiling water
+	- [ ] 1/4 cup cool water
+	- [ ] 1/4 cup + 2 tablespoons (50 g) all-purpose flour
+	- [ ] 1/4 cup peanut oil (or your favorite oil like olive oil, melted coconut oil, melted butter, or melted chicken fat etc.)
+	- [ ] 3/4 teaspoon salt
+	- [ ] 8 to 10 green onions , split down the middle and chopped (yield 1 cup)
+	- [ ] Vegetable oil for pan frying
+	- [ ] Dipping Sauce (Optional)
+	- [ ] 1 1/2 tablespoon soy sauce
+	- [ ] 1 tablespoon Chinkiang vinegar (or rice vinegar)
+	- [ ] 1/4 teaspoon sugar
+- Bubble tea
+	- [ ] Pearls
+	- [ ] Assam or decaf black tea
+	- [ ] boba straws
+	- [ ] 
+- Norway cocktail
+- Lefsa
