@@ -9,7 +9,7 @@ project: "[[(2026-12 mn christmas) plan 2026 MN Christmas trip]]"
 	- [x] Feta cheese
 	- [x] Pistachios
 	- [x] Champange Vineagar (bring from home)
-	- [ ] Quality olive oil (could bring from home)
+	- [x] Quality olive oil (could bring from home)
 	- [x] Dijon Mustard
 	- [x] Maple Syrup (ask permission from mom - 1tbsp)
 	- [x] Salt
@@ -17,23 +17,28 @@ project: "[[(2026-12 mn christmas) plan 2026 MN Christmas trip]]"
 	- [x] Garlic powder
 	- [x] Shallot
 - Scallion Pancakes + dipping sauce
-	- [ ] 2 cups (300 g) all-purpose flour
-	- [ ] 1/2 teaspoon salt
-	- [ ] 1/2 cup boiling water
-	- [ ] 1/4 cup cool water
-	- [ ] 1/4 cup + 2 tablespoons (50 g) all-purpose flour
-	- [ ] 1/4 cup peanut oil (or your favorite oil like olive oil, melted coconut oil, melted butter, or melted chicken fat etc.)
-	- [ ] 3/4 teaspoon salt
+	- [x] 2 cups (300 g) all-purpose flour
+	- [x] 1/2 teaspoon salt
+	- [x] 1/2 cup boiling water
+	- [x] 1/4 cup cool water
+	- [x] 1/4 cup + 2 tablespoons (50 g) all-purpose flour
+	- [x] 1/4 cup peanut oil (or your favorite oil like olive oil, melted coconut oil, melted butter, or melted chicken fat etc.)
+	- [x] 3/4 teaspoon salt
 	- [x] 8 to 10 green onions , split down the middle and chopped (yield 1 cup)
-	- [ ] Vegetable oil for pan frying
+	- [x] Vegetable oil for pan frying
 	- [x] 1 1/2 tablespoon soy sauce
 	- [x] 1 tablespoon Chinkiang vinegar (or rice vinegar)
 	- [x] 1/4 teaspoon sugar
 - Bubble tea
-	- [ ] Pearls
-	- [ ] Assam or decaf black tea
 	- [x] boba straws
-	- [ ] 
+	- [x] 1 cup dried black tapioca pearls
+	- [x] 8 cups water (for boiling pearls)
+	- [x] ½ cup dark brown sugar (or muscovado)
+	- [x] ¼ cup water (for the syrup)
+	- [x] 8 black tea bags (decaf for late night), e.g. Assam
+	- [x] 4 cups boiling water (for tea)
+	- [x] 2 cups whole milk (or oat milk)
+	- [x] 3 tablespoons sweetened condensed milk or sugar, to taste (optional)3 cups ice
 - Norway cocktail
 	- [x] cranberries
 	- [x] cranberry juice
@@ -42,8 +47,8 @@ project: "[[(2026-12 mn christmas) plan 2026 MN Christmas trip]]"
 	- [x] soda water
 	- [x] fancy toothpicks
 - Lefsa
-	- [ ] need lefse
-	- [ ] salted butter
+	- [x] lefse
+	- [x] salted butter
 	- [ ] cinnamon and sugar
-	- [ ] blueberries
-	- [ ] strawberries
+	- [x] blueberries
+	- [x] strawberries
