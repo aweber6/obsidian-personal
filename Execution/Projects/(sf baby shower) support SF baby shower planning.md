@@ -45,6 +45,7 @@ Invite list:
 26. Mary Lisa + Mark
 27. Kyle + Godelyn
 28. Rob + Janet
+29. Erica + Kids?
 
 Location Ideas:
 - https://www.peerspace.com/pages/listings/61f86ffebdb172000d3dba27?utm_source=copy_link&utm_campaign=listing_sharing
