@@ -1,6 +1,6 @@
 ---
 type: task
-when: Today
+when: Upcoming
 context: Anywhere
 project: "[[(2026-12 mn christmas) plan 2026 MN Christmas trip]]"
 project-id: P0039
