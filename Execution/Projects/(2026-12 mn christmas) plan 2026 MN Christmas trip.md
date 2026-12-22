@@ -59,25 +59,25 @@ travel-companions:
 ## Places to Visit
 
 ## Packing List
-- [ ] Clothes
-- [ ] Toiletries
-- [ ] Rings + Jewelry
-- [ ] Laundry bag
-- [ ] Water bottle
-- [ ] Sunglasses
-- [ ] Sun screen
+- [x] Clothes
+- [x] Toiletries
+- [x] Rings + Jewelry
+- [x] Laundry bag
+- [x] Water bottle
+- [x] Sunglasses
+- [x] Sun screen
 - [ ] Zbiotics
-- [ ] License
-- [ ] Extra battery + watch charger
+- [x] License
+- [x] Extra battery + watch charger
 - [ ] iPad
-- [ ] Kindle
-- [ ] Headphones
-- [ ] Camera Lenses
-- [ ] Travel pillow
-- [ ] Sleep mask
+- [x] Kindle
+- [x] Headphones
+- [x] Camera Lenses
+- [x] Travel pillow
+- [x] Sleep mask
 - [ ] Sudafed
-- [ ] Passport
-- [ ] Universal Outlet converter
+- [x] Passport
+- [x] Universal Outlet converter
 - [ ] Cash
 
 ## Before Travel Checklists
@@ -92,11 +92,11 @@ travel-companions:
 ### Day of
 - [ ] Take out garbage
 - [ ] Water plants
-- [ ] Clean out refrigerator
-- [ ] Parking pass for genentech
+- [x] Clean out refrigerator
+- [x] Parking pass for genentech
 - [ ] T-mobile phone plan
 - [ ] Turn off lights
-- [ ] Turn off air conditioning
+- [x] Turn off air conditioning
 
 ---
 
