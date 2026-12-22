@@ -1,6 +1,6 @@
 ---
 type: task
-when: Upcoming
+when: Today
 context: Home
 project: "[[(nursery rework orchestrator) plan rework of home for nursery]]"
 project-id: P0035
