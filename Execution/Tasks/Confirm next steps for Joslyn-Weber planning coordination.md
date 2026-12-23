@@ -1,6 +1,6 @@
 ---
 type: task
-when: Upcoming
+when: Today
 context: Correspondence
 project: "[[(sf baby shower) support SF baby shower planning]]"
 project-id: P0038

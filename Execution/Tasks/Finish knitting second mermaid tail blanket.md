@@ -1,6 +1,6 @@
 ---
 type: task
-when: Upcoming
+when: Today
 context: Home
 project: "[[(mermaid tail blankets) knit mermaid tail blankets for ownwuneme girls]]"
 project-id: P0041
