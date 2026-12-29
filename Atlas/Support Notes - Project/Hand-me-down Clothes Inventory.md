@@ -24,9 +24,18 @@ Shorts
 - 1 shorts
 - 4 pants
 - 1 long sleeve onesie
-- 2 short sleeve onesie
+- 2 short sleeve onesies
+- 4 short sleeve rompers
+- 3 long sleeve pajamas
 
 ## 3M
+- 4 sleep sacs
+- 1 pants
+- 4 short sleeve onesies (one vikings)
+- 2 short sleeve rompers
+- 2 long sleeve shirts
+- 2 fuzzy jackets
+- 4 long sleeve pajamas
 
 ## 3-6M
 
