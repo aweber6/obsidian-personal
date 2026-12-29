@@ -49,9 +49,7 @@ Invite list:
 
 Location Ideas:
 - https://www.peerspace.com/pages/listings/61f86ffebdb172000d3dba27?utm_source=copy_link&utm_campaign=listing_sharing
-
 - https://www.peerspace.com/pages/listings/5cc32ab1fa938c000cb549be?utm_source=copy_link&utm_campaign=listing_sharing
-
 - https://www.peerspace.com/pages/listings/58bdec7598e6b90a00d359f7?utm_source=copy_link&utm_campaign=listing_sharing
 ---
 ## Notes

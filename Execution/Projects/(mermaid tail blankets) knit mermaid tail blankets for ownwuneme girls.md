@@ -7,9 +7,9 @@ slug: mermaid_tail_blankets_P0041
 area:
   - "[[Knitting]]"
 effort:
-status: active
+status: complete
 start-date: 2026-07-14
-end-date:
+end-date: 2026-12-23
 order: "1"
 ---
 
