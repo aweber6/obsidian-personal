@@ -4,6 +4,8 @@ project: "[[(sf baby shower) support SF baby shower planning]]"
 ---
 Short-sleeve Onesies
 Long-sleeve Onesies
+One-peice PJs
+Shorts
 
 
 
