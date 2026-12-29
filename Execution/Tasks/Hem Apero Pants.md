@@ -1,6 +1,6 @@
 ---
 type: task
-when: Anytime
+when: Upcoming
 context: Home
 project: "[[(maternity wardrobe) purchase maternity wardrobe]]"
 project-id: P0036

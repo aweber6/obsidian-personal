@@ -1,6 +1,6 @@
 ---
 type: task
-when: Anytime
+when: Complete
 context: Lou
 project: "[[(sf baby shower) support SF baby shower planning]]"
 project-id: P0038
