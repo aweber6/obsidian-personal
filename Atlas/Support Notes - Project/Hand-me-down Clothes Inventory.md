@@ -12,8 +12,19 @@ Shorts
 
 
 ## Newborn
+- 1 dress
+- 1 america outfit (shorts/shirt)
+- 7 pants (one premmie)
+- 2 long sleeve onesies
+- 7 short sleeve onesies
+- 10 long sleeve pajamas (one premmie)
 
 ## 0-3M
+- 1 fuzzy vest
+- 1 shorts
+- 4 pants
+- 1 long sleeve onesie
+- 2 short sleeve onesie
 
 ## 3M
 
